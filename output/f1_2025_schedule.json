@@ -1,0 +1,986 @@
+[
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/australia",
+    "event_title": "Australian Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-03-14",
+    "start_time": "01:30",
+    "end_time": "02:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/australia",
+    "event_title": "Australian Grand Prix 2025 - F1 Race",
+    "session": "Practice 2",
+    "date": "2025-03-14",
+    "start_time": "05:00",
+    "end_time": "06:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/australia",
+    "event_title": "Australian Grand Prix 2025 - F1 Race",
+    "session": "Practice 3",
+    "date": "2025-03-15",
+    "start_time": "01:30",
+    "end_time": "02:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/australia",
+    "event_title": "Australian Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-03-15",
+    "start_time": "05:00",
+    "end_time": "06:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/australia",
+    "event_title": "Australian Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-03-16",
+    "start_time": "04:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/austria",
+    "event_title": "Austrian Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-06-27",
+    "start_time": "11:30",
+    "end_time": "12:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/austria",
+    "event_title": "Austrian Grand Prix 2025 - F1 Race",
+    "session": "Practice 2",
+    "date": "2025-06-27",
+    "start_time": "15:00",
+    "end_time": "16:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/austria",
+    "event_title": "Austrian Grand Prix 2025 - F1 Race",
+    "session": "Practice 3",
+    "date": "2025-06-28",
+    "start_time": "10:30",
+    "end_time": "11:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/austria",
+    "event_title": "Austrian Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-06-28",
+    "start_time": "14:00",
+    "end_time": "15:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/austria",
+    "event_title": "Austrian Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-06-29",
+    "start_time": "13:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/azerbaijan",
+    "event_title": "Azerbaijan Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-09-19",
+    "start_time": "08:30",
+    "end_time": "09:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/azerbaijan",
+    "event_title": "Azerbaijan Grand Prix 2025 - F1 Race",
+    "session": "Practice 2",
+    "date": "2025-09-19",
+    "start_time": "12:00",
+    "end_time": "13:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/azerbaijan",
+    "event_title": "Azerbaijan Grand Prix 2025 - F1 Race",
+    "session": "Practice 3",
+    "date": "2025-09-20",
+    "start_time": "08:30",
+    "end_time": "09:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/azerbaijan",
+    "event_title": "Azerbaijan Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-09-20",
+    "start_time": "12:00",
+    "end_time": "13:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/azerbaijan",
+    "event_title": "Azerbaijan Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-09-21",
+    "start_time": "11:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/bahrain",
+    "event_title": "Bahrain Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-04-11",
+    "start_time": "11:30",
+    "end_time": "12:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/bahrain",
+    "event_title": "Bahrain Grand Prix 2025 - F1 Race",
+    "session": "Practice 2",
+    "date": "2025-04-11",
+    "start_time": "15:00",
+    "end_time": "16:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/bahrain",
+    "event_title": "Bahrain Grand Prix 2025 - F1 Race",
+    "session": "Practice 3",
+    "date": "2025-04-12",
+    "start_time": "12:30",
+    "end_time": "13:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/bahrain",
+    "event_title": "Bahrain Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-04-12",
+    "start_time": "16:00",
+    "end_time": "17:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/bahrain",
+    "event_title": "Bahrain Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-04-13",
+    "start_time": "15:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/belgium",
+    "event_title": "Belgian Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-07-25",
+    "start_time": "10:30",
+    "end_time": "11:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/belgium",
+    "event_title": "Belgian Grand Prix 2025 - F1 Race",
+    "session": "Sprint Qualifying",
+    "date": "2025-07-25",
+    "start_time": "14:30",
+    "end_time": "15:14"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/belgium",
+    "event_title": "Belgian Grand Prix 2025 - F1 Race",
+    "session": "Sprint",
+    "date": "2025-07-26",
+    "start_time": "10:00",
+    "end_time": "10:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/belgium",
+    "event_title": "Belgian Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-07-26",
+    "start_time": "14:00",
+    "end_time": "15:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/belgium",
+    "event_title": "Belgian Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-07-27",
+    "start_time": "13:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/brazil",
+    "event_title": "Sao Paulo Grand Prix 2025, Brazil - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-11-07",
+    "start_time": "14:30",
+    "end_time": "15:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/brazil",
+    "event_title": "Sao Paulo Grand Prix 2025, Brazil - F1 Race",
+    "session": "Sprint Qualifying",
+    "date": "2025-11-07",
+    "start_time": "18:30",
+    "end_time": "19:14"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/brazil",
+    "event_title": "Sao Paulo Grand Prix 2025, Brazil - F1 Race",
+    "session": "Sprint",
+    "date": "2025-11-08",
+    "start_time": "14:00",
+    "end_time": "15:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/brazil",
+    "event_title": "Sao Paulo Grand Prix 2025, Brazil - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-11-08",
+    "start_time": "18:00",
+    "end_time": "19:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/brazil",
+    "event_title": "Sao Paulo Grand Prix 2025, Brazil - F1 Race",
+    "session": "Race",
+    "date": "2025-11-09",
+    "start_time": "17:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/canada",
+    "event_title": "Canadian Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-06-13",
+    "start_time": "17:30",
+    "end_time": "18:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/canada",
+    "event_title": "Canadian Grand Prix 2025 - F1 Race",
+    "session": "Practice 2",
+    "date": "2025-06-13",
+    "start_time": "21:00",
+    "end_time": "22:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/canada",
+    "event_title": "Canadian Grand Prix 2025 - F1 Race",
+    "session": "Practice 3",
+    "date": "2025-06-14",
+    "start_time": "16:30",
+    "end_time": "17:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/canada",
+    "event_title": "Canadian Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-06-14",
+    "start_time": "20:00",
+    "end_time": "21:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/canada",
+    "event_title": "Canadian Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-06-15",
+    "start_time": "18:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/china",
+    "event_title": "Chinese Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-03-21",
+    "start_time": "03:30",
+    "end_time": "04:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/china",
+    "event_title": "Chinese Grand Prix 2025 - F1 Race",
+    "session": "Sprint Qualifying",
+    "date": "2025-03-21",
+    "start_time": "07:30",
+    "end_time": "08:14"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/china",
+    "event_title": "Chinese Grand Prix 2025 - F1 Race",
+    "session": "Sprint",
+    "date": "2025-03-22",
+    "start_time": "03:00",
+    "end_time": "04:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/china",
+    "event_title": "Chinese Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-03-22",
+    "start_time": "07:00",
+    "end_time": "08:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/china",
+    "event_title": "Chinese Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-03-23",
+    "start_time": "07:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/emiliaromagna",
+    "event_title": "Emilia-Romagna Grand Prix 2025 - Italian F1 Race, Imola",
+    "session": "Practice 1",
+    "date": "2025-05-16",
+    "start_time": "11:30",
+    "end_time": "12:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/emiliaromagna",
+    "event_title": "Emilia-Romagna Grand Prix 2025 - Italian F1 Race, Imola",
+    "session": "Practice 2",
+    "date": "2025-05-16",
+    "start_time": "15:00",
+    "end_time": "16:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/emiliaromagna",
+    "event_title": "Emilia-Romagna Grand Prix 2025 - Italian F1 Race, Imola",
+    "session": "Practice 3",
+    "date": "2025-05-17",
+    "start_time": "10:30",
+    "end_time": "11:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/emiliaromagna",
+    "event_title": "Emilia-Romagna Grand Prix 2025 - Italian F1 Race, Imola",
+    "session": "Qualifying",
+    "date": "2025-05-17",
+    "start_time": "14:00",
+    "end_time": "15:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/emiliaromagna",
+    "event_title": "Emilia-Romagna Grand Prix 2025 - Italian F1 Race, Imola",
+    "session": "Race",
+    "date": "2025-05-18",
+    "start_time": "13:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/great-britain",
+    "event_title": "British Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-07-04",
+    "start_time": "11:30",
+    "end_time": "12:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/great-britain",
+    "event_title": "British Grand Prix 2025 - F1 Race",
+    "session": "Practice 2",
+    "date": "2025-07-04",
+    "start_time": "15:00",
+    "end_time": "16:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/great-britain",
+    "event_title": "British Grand Prix 2025 - F1 Race",
+    "session": "Practice 3",
+    "date": "2025-07-05",
+    "start_time": "10:30",
+    "end_time": "11:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/great-britain",
+    "event_title": "British Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-07-05",
+    "start_time": "14:00",
+    "end_time": "15:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/great-britain",
+    "event_title": "British Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-07-06",
+    "start_time": "14:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/hungary",
+    "event_title": "Hungarian Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-08-01",
+    "start_time": "11:30",
+    "end_time": "12:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/hungary",
+    "event_title": "Hungarian Grand Prix 2025 - F1 Race",
+    "session": "Practice 2",
+    "date": "2025-08-01",
+    "start_time": "15:00",
+    "end_time": "16:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/hungary",
+    "event_title": "Hungarian Grand Prix 2025 - F1 Race",
+    "session": "Practice 3",
+    "date": "2025-08-02",
+    "start_time": "10:30",
+    "end_time": "11:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/hungary",
+    "event_title": "Hungarian Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-08-02",
+    "start_time": "14:00",
+    "end_time": "15:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/hungary",
+    "event_title": "Hungarian Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-08-03",
+    "start_time": "13:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/italy",
+    "event_title": "Italian Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-09-05",
+    "start_time": "11:30",
+    "end_time": "12:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/italy",
+    "event_title": "Italian Grand Prix 2025 - F1 Race",
+    "session": "Practice 2",
+    "date": "2025-09-05",
+    "start_time": "15:00",
+    "end_time": "16:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/italy",
+    "event_title": "Italian Grand Prix 2025 - F1 Race",
+    "session": "Practice 3",
+    "date": "2025-09-06",
+    "start_time": "10:30",
+    "end_time": "11:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/italy",
+    "event_title": "Italian Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-09-06",
+    "start_time": "14:00",
+    "end_time": "15:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/italy",
+    "event_title": "Italian Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-09-07",
+    "start_time": "13:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/japan",
+    "event_title": "Japanese Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-04-04",
+    "start_time": "02:30",
+    "end_time": "03:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/japan",
+    "event_title": "Japanese Grand Prix 2025 - F1 Race",
+    "session": "Practice 2",
+    "date": "2025-04-04",
+    "start_time": "06:00",
+    "end_time": "07:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/japan",
+    "event_title": "Japanese Grand Prix 2025 - F1 Race",
+    "session": "Practice 3",
+    "date": "2025-04-05",
+    "start_time": "02:30",
+    "end_time": "03:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/japan",
+    "event_title": "Japanese Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-04-05",
+    "start_time": "06:00",
+    "end_time": "07:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/japan",
+    "event_title": "Japanese Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-04-06",
+    "start_time": "05:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/las-vegas",
+    "event_title": "Las Vegas Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-11-21",
+    "start_time": "00:30",
+    "end_time": "01:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/las-vegas",
+    "event_title": "Las Vegas Grand Prix 2025 - F1 Race",
+    "session": "Practice 2",
+    "date": "2025-11-21",
+    "start_time": "04:00",
+    "end_time": "05:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/las-vegas",
+    "event_title": "Las Vegas Grand Prix 2025 - F1 Race",
+    "session": "Practice 3",
+    "date": "2025-11-22",
+    "start_time": "00:30",
+    "end_time": "01:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/las-vegas",
+    "event_title": "Las Vegas Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-11-22",
+    "start_time": "04:00",
+    "end_time": "05:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/las-vegas",
+    "event_title": "Las Vegas Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-11-23",
+    "start_time": "04:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/mexico",
+    "event_title": "Mexico City Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-10-24",
+    "start_time": "18:30",
+    "end_time": "19:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/mexico",
+    "event_title": "Mexico City Grand Prix 2025 - F1 Race",
+    "session": "Practice 2",
+    "date": "2025-10-24",
+    "start_time": "22:00",
+    "end_time": "23:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/mexico",
+    "event_title": "Mexico City Grand Prix 2025 - F1 Race",
+    "session": "Practice 3",
+    "date": "2025-10-25",
+    "start_time": "17:30",
+    "end_time": "18:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/mexico",
+    "event_title": "Mexico City Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-10-25",
+    "start_time": "21:00",
+    "end_time": "22:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/mexico",
+    "event_title": "Mexico City Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-10-26",
+    "start_time": "20:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/miami",
+    "event_title": "Miami Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-05-02",
+    "start_time": "16:30",
+    "end_time": "17:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/miami",
+    "event_title": "Miami Grand Prix 2025 - F1 Race",
+    "session": "Sprint Qualifying",
+    "date": "2025-05-02",
+    "start_time": "20:30",
+    "end_time": "21:14"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/miami",
+    "event_title": "Miami Grand Prix 2025 - F1 Race",
+    "session": "Sprint",
+    "date": "2025-05-03",
+    "start_time": "16:00",
+    "end_time": "16:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/miami",
+    "event_title": "Miami Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-05-03",
+    "start_time": "20:00",
+    "end_time": "21:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/miami",
+    "event_title": "Miami Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-05-04",
+    "start_time": "20:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/monaco",
+    "event_title": "Monaco Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-05-23",
+    "start_time": "11:30",
+    "end_time": "12:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/monaco",
+    "event_title": "Monaco Grand Prix 2025 - F1 Race",
+    "session": "Practice 2",
+    "date": "2025-05-23",
+    "start_time": "15:00",
+    "end_time": "16:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/monaco",
+    "event_title": "Monaco Grand Prix 2025 - F1 Race",
+    "session": "Practice 3",
+    "date": "2025-05-24",
+    "start_time": "10:30",
+    "end_time": "11:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/monaco",
+    "event_title": "Monaco Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-05-24",
+    "start_time": "14:00",
+    "end_time": "15:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/monaco",
+    "event_title": "Monaco Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-05-25",
+    "start_time": "13:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/netherlands",
+    "event_title": "Dutch Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-08-29",
+    "start_time": "10:30",
+    "end_time": "11:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/netherlands",
+    "event_title": "Dutch Grand Prix 2025 - F1 Race",
+    "session": "Practice 2",
+    "date": "2025-08-29",
+    "start_time": "14:00",
+    "end_time": "15:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/netherlands",
+    "event_title": "Dutch Grand Prix 2025 - F1 Race",
+    "session": "Practice 3",
+    "date": "2025-08-30",
+    "start_time": "09:30",
+    "end_time": "10:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/netherlands",
+    "event_title": "Dutch Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-08-30",
+    "start_time": "13:00",
+    "end_time": "14:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/netherlands",
+    "event_title": "Dutch Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-08-31",
+    "start_time": "13:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/pre-season-testing",
+    "event_title": "2025 F1 Pre-Season Testing - Bahrain",
+    "session": "Day 1",
+    "date": "2025-02-26",
+    "start_time": "07:00",
+    "end_time": "16:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/pre-season-testing",
+    "event_title": "2025 F1 Pre-Season Testing - Bahrain",
+    "session": "Day 2",
+    "date": "2025-02-27",
+    "start_time": "07:00",
+    "end_time": "16:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/pre-season-testing",
+    "event_title": "2025 F1 Pre-Season Testing - Bahrain",
+    "session": "Day 3",
+    "date": "2025-02-28",
+    "start_time": "07:00",
+    "end_time": "16:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/qatar",
+    "event_title": "Qatar Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-11-28",
+    "start_time": "13:30",
+    "end_time": "14:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/qatar",
+    "event_title": "Qatar Grand Prix 2025 - F1 Race",
+    "session": "Sprint Qualifying",
+    "date": "2025-11-28",
+    "start_time": "17:30",
+    "end_time": "18:14"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/qatar",
+    "event_title": "Qatar Grand Prix 2025 - F1 Race",
+    "session": "Sprint",
+    "date": "2025-11-29",
+    "start_time": "14:00",
+    "end_time": "15:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/qatar",
+    "event_title": "Qatar Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-11-29",
+    "start_time": "18:00",
+    "end_time": "19:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/qatar",
+    "event_title": "Qatar Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-11-30",
+    "start_time": "16:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/saudi-arabia",
+    "event_title": "Saudi Arabian Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-04-18",
+    "start_time": "13:30",
+    "end_time": "14:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/saudi-arabia",
+    "event_title": "Saudi Arabian Grand Prix 2025 - F1 Race",
+    "session": "Practice 2",
+    "date": "2025-04-18",
+    "start_time": "17:00",
+    "end_time": "18:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/saudi-arabia",
+    "event_title": "Saudi Arabian Grand Prix 2025 - F1 Race",
+    "session": "Practice 3",
+    "date": "2025-04-19",
+    "start_time": "13:30",
+    "end_time": "14:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/saudi-arabia",
+    "event_title": "Saudi Arabian Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-04-19",
+    "start_time": "17:00",
+    "end_time": "18:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/saudi-arabia",
+    "event_title": "Saudi Arabian Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-04-20",
+    "start_time": "17:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/singapore",
+    "event_title": "Singapore Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-10-03",
+    "start_time": "09:30",
+    "end_time": "10:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/singapore",
+    "event_title": "Singapore Grand Prix 2025 - F1 Race",
+    "session": "Practice 2",
+    "date": "2025-10-03",
+    "start_time": "13:00",
+    "end_time": "14:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/singapore",
+    "event_title": "Singapore Grand Prix 2025 - F1 Race",
+    "session": "Practice 3",
+    "date": "2025-10-04",
+    "start_time": "09:30",
+    "end_time": "10:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/singapore",
+    "event_title": "Singapore Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-10-04",
+    "start_time": "13:00",
+    "end_time": "14:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/singapore",
+    "event_title": "Singapore Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-10-05",
+    "start_time": "12:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/spain",
+    "event_title": "Spanish Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-05-30",
+    "start_time": "11:30",
+    "end_time": "12:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/spain",
+    "event_title": "Spanish Grand Prix 2025 - F1 Race",
+    "session": "Practice 2",
+    "date": "2025-05-30",
+    "start_time": "15:00",
+    "end_time": "16:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/spain",
+    "event_title": "Spanish Grand Prix 2025 - F1 Race",
+    "session": "Practice 3",
+    "date": "2025-05-31",
+    "start_time": "10:30",
+    "end_time": "11:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/spain",
+    "event_title": "Spanish Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-05-31",
+    "start_time": "14:00",
+    "end_time": "15:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/spain",
+    "event_title": "Spanish Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-06-01",
+    "start_time": "13:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/united-arab-emirates",
+    "event_title": "Abu Dhabi Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-12-05",
+    "start_time": "09:30",
+    "end_time": "10:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/united-arab-emirates",
+    "event_title": "Abu Dhabi Grand Prix 2025 - F1 Race",
+    "session": "Practice 2",
+    "date": "2025-12-05",
+    "start_time": "13:00",
+    "end_time": "14:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/united-arab-emirates",
+    "event_title": "Abu Dhabi Grand Prix 2025 - F1 Race",
+    "session": "Practice 3",
+    "date": "2025-12-06",
+    "start_time": "10:30",
+    "end_time": "11:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/united-arab-emirates",
+    "event_title": "Abu Dhabi Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-12-06",
+    "start_time": "14:00",
+    "end_time": "15:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/united-arab-emirates",
+    "event_title": "Abu Dhabi Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-12-07",
+    "start_time": "13:00",
+    "end_time": null
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/united-states",
+    "event_title": "United States Grand Prix 2025 - F1 Race",
+    "session": "Practice 1",
+    "date": "2025-10-17",
+    "start_time": "17:30",
+    "end_time": "18:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/united-states",
+    "event_title": "United States Grand Prix 2025 - F1 Race",
+    "session": "Sprint Qualifying",
+    "date": "2025-10-17",
+    "start_time": "21:30",
+    "end_time": "22:14"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/united-states",
+    "event_title": "United States Grand Prix 2025 - F1 Race",
+    "session": "Sprint",
+    "date": "2025-10-18",
+    "start_time": "17:00",
+    "end_time": "17:30"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/united-states",
+    "event_title": "United States Grand Prix 2025 - F1 Race",
+    "session": "Qualifying",
+    "date": "2025-10-18",
+    "start_time": "21:00",
+    "end_time": "22:00"
+  },
+  {
+    "event_url": "https://www.formula1.com/en/racing/2025/united-states",
+    "event_title": "United States Grand Prix 2025 - F1 Race",
+    "session": "Race",
+    "date": "2025-10-19",
+    "start_time": "19:00",
+    "end_time": null
+  }
+]
